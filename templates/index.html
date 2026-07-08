@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Learning Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Interview Prep</span>
+                </div>
+                <p class="subtitle">Master Your Skills</p>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search questions...">
+            </div>
+            <div class="question-count">
+                <span id="totalQuestions">0</span> Questions
+            </div>
+            <ul class="question-list" id="questionList">
+                <!-- Questions loaded dynamically -->
+            </ul>
+        </aside>
+        
+        <main class="content">
+            <div class="content-wrapper">
+                <div class="content-header" id="contentHeader" style="display: none;">
+                    <div class="question-badge">Question</div>
+                    <h1 id="questionTitle">Select a question to begin</h1>
+                </div>
+                <div class="content-body" id="contentBody">
+                    <div class="placeholder">
+                        <div class="placeholder-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h2>Welcome to Your Learning Portal</h2>
+                        <p>Select a question from the sidebar to start learning</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
